@@ -1,5 +1,5 @@
 # NYSE Composite Index: Next-Day Return Direction Classification Project
-#### A project investigating the ability of standard ML models to predict the next-day return direction of the NYSE Composite Index (NYA) from price-derived and volume-derived technical features.
+#### A project investigating the ability of classical, ensemble and deep-learning ML models to predict the next-day return direction of the NYSE Composite Index (NYA) from price-derived and volume-derived technical features.
 
 ## Overview
 
